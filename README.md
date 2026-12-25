@@ -1,10 +1,8 @@
-*This project has been created as part of the 42 curriculum by mmubina.*
-
 # push_swap
 
 ## Description
 
-**push_swap** is a sorting algorithm project from the 42 school curriculum. The goal is to sort a stack of integers using two stacks (`a` and `b`) and a restricted set of operations, while producing the **smallest possible number of instructions**.
+**push_swap** is a sorting algorithm project. The goal is to sort a stack of integers using two stacks (`a` and `b`) and a restricted set of operations, while producing the **smallest possible number of instructions**.
 
 The available operations are:
 

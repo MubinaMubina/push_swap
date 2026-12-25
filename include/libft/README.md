@@ -2,7 +2,7 @@
 
 Libft is a custom C library built from scratch that reimplements many standard C library functions and adds additional utilities for string manipulation, memory management, and linked list handling.
 
-This project was developed as part of the 42 curriculum to strengthen understanding of C fundamentals, memory, and data structures.
+This project was developed to strengthen understanding of C fundamentals, memory, and data structures.
 
 ---
 
